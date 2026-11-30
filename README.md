@@ -1,18 +1,21 @@
 # Salut, moi c'est Ahmed KAMMOUN 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=Ing%C3%A9nieur+Syst%C3%A8mes+Embarqu%C3%A9s;Sp%C3%A9cialiste+Software+Automobile;Passionn%C3%A9+d'IoT%2C+Edge+AI+%26+Vision+par+Ordinateur" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=Ing%C3%A9nieur+Syst%C3%A8mes+Embarqu%C3%A9s;Sp%C3%A9cialis%C3%A9+en+Software+Automobile;Passionn%C3%A9+d'IoT%2C+Edge+AI+%26+Vision+par+Ordinateur" alt="Typing SVG" />
 </p>
 
 ---
 
 ## 👨‍💻 À propos de moi
 
-Ingénieur diplômé en **Génie des Systèmes Électroniques & Systèmes Embarqués** et étudiant en **Master 2 en Technologies de l'Information et de la Communication (Spécialité Software Automobile)** à l'ENET'Com.
+Ingénieur diplômé en **Génie des Systèmes Électroniques & Systèmes Embarqués**, actuellement étudiant en **Master 2 en Technologies de l'Information et de la Communication (Spécialité Ingénierie Automobile et Aéronautique)** à l'ENET'Com.
 
-- 🚗 **Domaines d'expertise** : Développement logiciel embarqué automobile, architectures temps réel (**FreeRTOS**), protocoles de communication & diagnostic automobile (**CAN/J1939**, **LIN**, **OBD-II**, **XCP**).
+🎯 **Mon profil & orientation principale :**
+Bien qu'issu d'un cursus couvrant l'automobile et l'aéronautique, je concentre pleinement mon expertise sur le **Software Automobile** : développement de logiciels embarqués critiques, protocoles de communication véhiculaire et intégration d'OS temps réel.
+
+- 🚗 **Cœur de compétence (Software Automobile)** : Systèmes temps réel (**FreeRTOS**), protocoles de communication & diagnostic embarqués (**CAN / J1939**, **LIN**, **OBD-II**, **XCP**), développement de drivers et validation sur bancs d'essais (**Vehicle Spy**).
 - 🧠 **Edge AI & Vision Embarquée** : Déploiement et optimisation de modèles Deep Learning (**YOLOv8**, **CNNs**) sur processeurs et cibles à ressources limitées (Raspberry Pi, ESP32).
-- ⚙️ **Conception & Validation Logicielle** : Firmware en **C/C++**, gestion multitâche temps réel, émulation système (**QEMU**) et validation sur bancs d'essais (**Vehicle Spy**).
+- ⚙️ **Conception & Validation Logicielle** : Firmware en **C/C++**, gestion multitâche temps réel, émulation système (**QEMU**) et intégration de capteurs/actionneurs.
 
 ---
 
