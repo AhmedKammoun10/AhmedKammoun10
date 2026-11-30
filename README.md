@@ -1,7 +1,7 @@
 # Salut, moi c'est Ahmed KAMMOUN 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=Ing%C3%A9nieur+en+G%C3%A9nie+des+Syst%C3%A8mes+%C3%89lectroniques+%26+Communication;Sp%C3%A9cialis%C3%A9+en+Software+Automobile;Passionn%C3%A9+d'IoT%2C+Edge+AI+%26+Syst%C3%A8mes+Embarqu%C3%A9s" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=750&lines=Ing%C3%A9nieur+Syst%C3%A8mes+%C3%89lectroniques+%26+Embarqu%C3%A9s;Sp%C3%A9cialis%C3%A9+en+Software+Automobile;Passionn%C3%A9+d'IoT%2C+Edge+AI+%26+Temps+R%C3%A9el" alt="Typing SVG" />
 </p>
 
 ---
