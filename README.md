@@ -28,9 +28,9 @@ Passionné par l'électronique embarquée, l'IoT et l'IA, avec une orientation m
 
 ## 💼 Expérience Professionnelle
 
-### **Intégration de FreeRTOS sur une plateforme embarquée**
+### [Intégration de FreeRTOS sur une plateforme embarquée](https://github.com/AhmedKammoun10/freertos-rl78-instrument-cluster)
 *ACTIA Aeronautic Services Tunisie*
-- Intégration de FreeRTOS sur un combiné d'instruments pour véhicule lourd.
+- Intégration de FreeRTOS sur un combiné d'instruments pour véhicule lourd (plateforme Renesas RL78/G14).
 - Développement en C embarqué d’une communication CAN/J1939 via MCP2518FD.
 - Gestion de la synchronisation entre les différentes tâches de l’application.
 - Tests et validation des échanges CAN via Vehicle Spy et de l’interface utilisateur.
