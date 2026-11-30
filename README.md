@@ -41,7 +41,7 @@ Passionné par l'électronique embarquée, l'IoT et l'IA, avec une orientation m
 - Intégration de YOLOv8n pour la détection et la localisation des déchets.
 - Conception d'une application Flutter pour le suivi et le pilotage du robot.
 
-### **Développement d’un outil de diagnostic I²C**
+### [Développement d’un outil de diagnostic I²C](https://github.com/AhmedKammoun10/I2C-Scanner-Driver)
 *Artibedded*
 - Développement en C++ d'un outil de détection automatique des périphériques I²C.
 - Intégration d'un multiplexeur I²C pour gérer les conflits d'adresses.
@@ -51,7 +51,7 @@ Passionné par l'électronique embarquée, l'IoT et l'IA, avec une orientation m
 
 ## 🔬 Projets Académiques & Personnels
 
-### **Développement d’un système intelligent d’analyse émotionnelle**
+### [Développement d’un système intelligent d’analyse émotionnelle](https://github.com/AhmedKammoun10/Analyse-Emotionnelle)
 *École Nationale d’Électronique et des Télécommunications (ENET'Com)*
 - Analyse comparative d'architectures CNN pour la reconnaissance des émotions.
 - Déploiement d'un modèle CNN optimisé sur Raspberry Pi 5.
