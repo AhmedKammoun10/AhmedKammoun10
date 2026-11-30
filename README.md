@@ -1,18 +1,18 @@
 # Salut, moi c'est Ahmed KAMMOUN 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=Ing%C3%A9nieur+Syst%C3%A8mes+Embarqu%C3%A9s;Sp%C3%A9cialiste+Automobile+%26+A%C3%A9ronautique;Passionn%C3%A9+d'IoT%2C+Edge+AI+%26+Vision+par+Ordinateur" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=Ing%C3%A9nieur+Syst%C3%A8mes+Embarqu%C3%A9s;Sp%C3%A9cialiste+Software+Automobile;Passionn%C3%A9+d'IoT%2C+Edge+AI+%26+Vision+par+Ordinateur" alt="Typing SVG" />
 </p>
 
 ---
 
 ## 👨‍💻 À propos de moi
 
-Ingénieur diplômé en **Génie des Systèmes Électroniques & Systèmes Embarqués** et étudiant en **Master 2 Ingénierie Automobile et Aéronautique** à l'ENET'Com.
+Ingénieur diplômé en **Génie des Systèmes Électroniques & Systèmes Embarqués** et étudiant en **Master 2 en Technologies de l'Information et de la Communication (Spécialité Software Automobile)** à l'ENET'Com.
 
-- 🚗 **Domaines d'expertise** : Systèmes embarqués temps réel (FreeRTOS), protocoles automobiles & industriels (CAN/J1939, OBD-II), et Edge AI.
-- 🧠 **Vision & IA Embarquée** : Déploiement et optimisation de modèles Deep Learning (YOLOv8, CNNs) sur microprocesseurs et cartes à ressources limitées (Raspberry Pi, ESP32).
-- ⚙️ **Conception matérielle & logicielle** : Intégration de capteurs, bus de communication, firmware en C/C++ et développement d'outils de diagnostic matériel.
+- 🚗 **Domaines d'expertise** : Développement logiciel embarqué automobile, systèmes temps réel (**FreeRTOS**), protocoles de communication & diagnostic automobile (**CAN/J1939**, **OBD-II**, **XCP**).
+- 🧠 **Edge AI & Vision Embarquée** : Déploiement et optimisation de modèles Deep Learning (**YOLOv8**, **CNNs**) sur processeurs et cibles à ressources contraintes (Raspberry Pi, ESP32).
+- ⚙️ **Conception logicielle embarquée** : Développement firmware en **C/C++**, gestion multitâche, synchronisation de processus et validation sur bancs d'essais automobiles.
 
 ---
 
@@ -21,8 +21,8 @@ Ingénieur diplômé en **Génie des Systèmes Électroniques & Systèmes Embarq
 ### 🚗 Protocoles & Réseaux Automobiles / Industriels
 `CAN / J1939` • `OBD-II` • `XCP` • `I²C` • `SPI` • `UART` • `TCP/IP`
 
-### 💻 Langages & OS Temps Réel
-`C` • `C++` • `Python` • `Assembleur` • `FreeRTOS` • `Linux Embarqué` • `Bash`
+### 💻 Langages & Systèmes Temps Réel
+`C (C embarqué)` • `C++` • `Python` • `Assembleur` • `FreeRTOS` • `Linux Embarqué` • `Bash`
 
 ### 🔌 Microcontrôleurs & Cartes Cibles
 `STM32` • `Renesas RL78/G14` • `ESP32 / ESP32-C6` • `Raspberry Pi (3B, 4, 5)` • `ATtiny85` • `Arduino`
@@ -30,25 +30,25 @@ Ingénieur diplômé en **Génie des Systèmes Électroniques & Systèmes Embarq
 ### 🧠 Edge AI, Vision & Frameworks
 `YOLOv8` • `TensorFlow / Keras` • `OpenCV` • `CNN (ResNet50, VGG16)` • `Flutter` • `Flask`
 
-### 🧰 Outils de Développement & Validation
-`STM32CubeIDE` • `IAR Embedded Workbench` • `Vehicle Spy` • `VS Code` • `Git / GitHub` • `QEMU` • `Wokwi`
+### 🧰 Outils de Développement & Validation Automobile
+`Vehicle Spy` • `STM32CubeIDE` • `IAR Embedded Workbench` • `VS Code` • `Git / GitHub` • `QEMU` • `Wokwi`
 
 ---
 
 ## 🚀 Projets & Réalisations Clés
 
-### 🚘 **Intégration FreeRTOS & Bus CAN/J1939 (Plateforme Véhicule Lourd)**
-- Intégration de l'OS temps réel **FreeRTOS** sur un combiné d'instruments pour véhicules lourds.
-- Développement du firmware en **C embarqué** pour communication CAN/J1939 via contrôleur **MCP2518FD**.
-- Gestion de la synchronisation multitâche et validation des trames CAN avec **Vehicle Spy**.
+### 🚘 **Intégration FreeRTOS & Bus CAN/J1939 (Combiné d'Instruments Véhicule Lourd)**
+- Intégration de l'OS temps réel **FreeRTOS** sur un combiné d'instruments pour véhicule lourd.
+- Développement en **C embarqué** d'une pile de communication CAN/J1939 via contrôleur **MCP2518FD**.
+- Gestion de la synchronisation multitâche applicative et validation des trames CAN avec **Vehicle Spy**.
+
+### 🧠 **Système d'Aide à la Conduite par Reconnaissance des Émotions (ADAS / Cockpit Intelligent)**
+- Développement et déploiement d'un système intelligent embarqué basé sur des architectures CNN optimisées sur **Raspberry Pi 5**.
+- Détection faciale en temps réel et couplage avec des actionneurs de contrôle pour la sécurité routière.
 
 ### 🤖 **Robot Mobile Autonome de Nettoyage**
 - Conception d'un système de navigation autonome sur **Raspberry Pi 4** couplé à une détection d'objets temps réel par **YOLOv8n**.
-- Développement d'une interface mobile en **Flutter** pour le suivi télémétrique et le pilotage distant du robot.
-
-### 🧠 **Système d'Aide à la Conduite par Reconnaissance des Émotions**
-- Étude comparative et déploiement d'architectures CNN optimisées sur **Raspberry Pi 5**.
-- Traitement vidéo en direct et asservissement d'actionneurs pour la sécurité routière.
+- Développement d'une interface mobile en **Flutter** pour le suivi télémétrique et le contrôle distant.
 
 ### 🔌 **Outil de Diagnostic & Scanner I²C Multiplexé**
 - Développement en **C++** d'un utilitaire de détection automatique d'adresses I²C sur microcontrôleur **ESP32-C6**.
