@@ -4,19 +4,101 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=750&lines=Ing%C3%A9nieur+Syst%C3%A8mes+%C3%89lectroniques+%26+Embarqu%C3%A9s;Sp%C3%A9cialis%C3%A9+en+Software+Automobile;Passionn%C3%A9+d'IoT%2C+Edge+AI+%26+Temps+R%C3%A9el" alt="Typing SVG" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Software_Automobile-0077b6?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/RTOS-FreeRTOS-0096c7?style=for-the-badge&logo=freertos&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bus-CAN_%2F_J1939_%7C_LIN-03045e?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Edge_AI-YOLOv8_%7C_CNN-ffb703?style=for-the-badge&logo=opencv&logoColor=black" />
+</p>
+
 ---
 
-## 👨‍💻 À propos de moi
+## 👨‍💻 Profil & Vision Professionnelle
 
-- 🎓 **Diplôme d'Ingénieur** : **Ingénieur en Génie des Systèmes Électroniques et Communication** (Spécialité : **Systèmes Embarqués**) — *École Nationale d'Électronique et des Télécommunications de Sfax (ENET'Com)*.
-- 🎓 **Master 2 en cours** : **Master Professionnel M2 en Technologies de l'Information et de la Communication** (Spécialité : **Ingénierie Automobile et Aéronautique**) — *ENET'Com*.
+Ingénieur diplômé en **Génie des Systèmes Électroniques et Communication** (Spécialité : **Systèmes Embarqués**) et actuellement en **Master Professionnel M2 en Technologies de l'Information et de la Communication** (Spécialité : **Ingénierie Automobile et Aéronautique**) à l'ENET'Com.
 
-🎯 **Orientation & Expertise :**  
-Tout en étant issu du parcours d'ingénierie automobile et aéronautique, je concentre mon expertise technique sur le **Software Automobile** : développement de logiciels embarqués critiques, protocoles de communication et intégration d'architectures temps réel.
+🎯 **Positionnement Technique :**  
+Je concentre pleinement mon expertise sur l'**ingénierie logicielle automobile (Automotive Software)** : développement de firmwares temps réel critiques, implémentation de protocoles de communication et de diagnostic véhiculaire, émulation système et intégration de l'Edge AI dans les architectures embarquées.
 
-- 🚗 **Cœur de compétence (Software Automobile)** : Systèmes temps réel (**FreeRTOS**), protocoles de communication & diagnostic embarqués (**CAN / J1939**, **LIN**, **OBD-II**, **XCP**), développement de drivers et validation sur bancs d'essais (**Vehicle Spy**).
-- 🧠 **Edge AI & Vision Embarquée** : Déploiement et optimisation de modèles Deep Learning (**YOLOv8**, **CNNs**) sur processeurs et cibles à ressources limitées (Raspberry Pi, ESP32).
-- ⚙️ **Conception & Validation Logicielle** : Firmware en **C/C++**, gestion multitâche temps réel, émulation système (**QEMU**) et intégration de capteurs/actionneurs.
+- 🚗 **Logiciel Automobile & Systèmes Temps Réel** : Maîtrise de l'OS temps réel **FreeRTOS**, intégration de piles de communication **CAN (SAE J1939)**, **LIN**, protocoles de diagnostic (**OBD-II**, **XCP**), gestion des interruptions matérielles et synchronisation multitâche (mutex, sémaphores, files de messages).
+- 🧠 **Edge AI & Vision Embarquée** : Optimisation et déploiement de modèles Deep Learning (**YOLOv8n**, **CNNs**) sur microprocesseurs et cibles contraintes (**Raspberry Pi 4/5**, **ESP32**).
+- ⚙️ **Conception, Émulation & Test** : Développement firmware en **C / C++**, validation sur banc de test et bus CAN avec **Vehicle Spy**, émulation matérielle avec **QEMU (ARM)** et simulation de circuits avec **Wokwi**.
+
+---
+
+## 💼 Expériences & Réalisations Professionnelles
+
+### 🚘 **Intégration de FreeRTOS sur une plateforme embarquée**
+*ACTIA Aeronautic Services Tunisie*  
+- **Architecture & OS Temps Réel** : Intégration de **FreeRTOS** sur microcontrôleur **Renesas RL78/G14** dédié à un combiné d'instruments pour véhicule lourd.
+- **Réseaux Embarqués** : Conception et développement en **C embarqué** d'une couche de communication **CAN/SAE J1939** et **LIN** via contrôleur externe **MCP2518FD**.
+- **Synchronisation & Robustesse** : Implémentation de mécanismes multitâches temps réel (gestion de priorités, mutex, sémaphores et files d'attente pour la synchronisation).
+- **Validation Véhiculaire** : Analyse, capture et validation des trames CAN et des signaux au banc avec **Vehicle Spy**.
+
+---
+
+### 🤖 [Conception et réalisation d’un robot de nettoyage](https://github.com/AhmedKammoun10/robot-nettoyage-intelligent)
+*TN SMART IOT*  
+- **Navigation & Traitement Embarqué** : Conception en **Python** d'un algorithme de navigation autonome déployé sur **Raspberry Pi 4**.
+- **Vision par Ordinateur & Inférence** : Intégration d'un modèle léger **YOLOv8n** avec **OpenCV** pour la détection et la localisation en temps réel des déchets et obstacles.
+- **Supervision Connectée** : Développement d'une interface mobile en **Flutter** communicant en IoT pour la télémesure, les alertes et le pilotage à distance.
+
+---
+
+### 🔌 **Développement d’un outil de diagnostic I²C**
+*Artibedded*  
+- **Diagnostic Matériel** : Développement en **C++** d'un outil autonome d'analyse et de diagnostic pour identifier les périphériques connectés au bus I²C.
+- **Gestion de Bus Multiplexé** : Résolution des conflits d'adresses matérielles via multiplexeur **TCA9548A**.
+- **Prototypage & Validation** : Conception d'un banc de test couplant un microcontrôleur **ESP32-C6** et deux nœuds cibles **ATtiny85**, validé sur simulateur **Wokwi**.
+
+---
+
+## 🔬 Projets Académiques & R&D Personnelle
+
+### 🧠 **Développement d’un système intelligent d’analyse émotionnelle**
+*Projet Académique — ENET'Com (Système Cockpit Intelligent / ADAS)*  
+- Analyse comparative de performances et d'empreinte mémoire entre architectures CNN (**VGG16**, **ResNet50**).
+- Optimisation et inférence du réseau neuronal sur cible **Raspberry Pi 5** pour le traitement vidéo en temps réel.
+- Prototype orienté sécurité du conducteur : asservissement d'actionneurs du véhicule selon l'état émotionnel détecté.
+
+### 🐧 [Validation de Logiciel Embarqué en Environnement Virtuel](https://github.com/Ahmedkammoun10/projet-qemu-raspberry)
+*Virtualisation & Linux Embarqué*  
+- Mise en place d'un environnement de virtualisation avec **QEMU** pour émuler une carte **Raspberry Pi 3B (ARM)**.
+- Déploiement d'un système **Linux embarqué**, compilation croisée de programmes en **C** et débogage distant avec **GDB**.
+- Automatisation des scénarios de test et de validation de binaires sans plateforme matérielle physique via scripts **Bash**.
+
+### 🌱 [Système d'Irrigation Intelligent](https://github.com/AhmedKammoun10/Agriculture-Intelligente)
+*Système Embarqué IoT & Machine Learning*  
+- Contrôleur autonome articulé autour d'un **ESP32-C6** couplé à un modèle d'inférence **MLP**.
+- Acquisition multicanale de métriques agronomiques (humidité du sol, température, humidité de l'air, ensoleillement).
+- Interface web de monitoring développée en **Flask** adossée à une base **SQLite** pour la persistance des données.
+
+---
+
+## 🛠️ Stack Technique
+
+<table>
+  <tr>
+    <td width="25%"><b>🚗 Protocoles Véhicule & Bus</b></td>
+    <td><code>CAN / SAE J1939</code>, <code>LIN</code>, <code>OBD-II</code>, <code>XCP</code>, <code>I²C</code>, <code>SPI</code>, <code>UART</code>, <code>TCP/IP</code></td>
+  </tr>
+  <tr>
+    <td><b>💻 Langages & OS Temps Réel</b></td>
+    <td><code>C (C embarqué)</code>, <code>C++</code>, <code>Python</code>, <code>Assembleur</code>, <code>FreeRTOS</code>, <code>Linux Embarqué</code>, <code>Bash</code></td>
+  </tr>
+  <tr>
+    <td><b>🔌 Cibles & Microcontrôleurs</b></td>
+    <td><code>STM32</code>, <code>Renesas RL78/G14</code>, <code>ESP32 / ESP32-C6</code>, <code>Raspberry Pi (3B, 4, 5)</code>, <code>ATtiny85</code>, <code>MCP2518FD</code>, <code>TCA9548A</code></td>
+  </tr>
+  <tr>
+    <td><b>🧠 Edge AI, Vision & Web</b></td>
+    <td><code>YOLOv8</code>, <code>TensorFlow / Keras</code>, <code>OpenCV</code>, <code>CNN (ResNet50, VGG16)</code>, <code>MLP</code>, <code>Flutter</code>, <code>Flask</code>, <code>SQLite</code></td>
+  </tr>
+  <tr>
+    <td><b>🧰 Outils & Bancs de Test</b></td>
+    <td><code>Vehicle Spy</code>, <code>STM32CubeIDE</code>, <code>IAR Embedded Workbench</code>, <code>QEMU</code>, <code>GDB</code>, <code>Wokwi</code>, <code>VS Code</code>, <code>Git / GitHub</code></td>
+  </tr>
+</table>
 
 ---
 
@@ -31,67 +113,7 @@ Tout en étant issu du parcours d'ingénierie automobile et aéronautique, je co
 
 ---
 
-## 🛠️ Stack Technique
-
-### 🚗 Protocoles & Réseaux Automobiles / Industriels
-`CAN / J1939` • `LIN` • `OBD-II` • `XCP` • `I²C` • `SPI` • `UART` • `TCP/IP`
-
-### 💻 Langages & Systèmes Temps Réel
-`C (C embarqué)` • `C++` • `Python` • `Assembleur` • `FreeRTOS` • `Linux Embarqué` • `Bash`
-
-### 🔌 Microcontrôleurs & Cartes Cibles
-`STM32` • `Renesas RL78/G14` • `ESP32 / ESP32-C6` • `Raspberry Pi (3B, 4, 5)` • `ATtiny85` • `Arduino`
-
-### 🧠 Edge AI, Vision & Machine Learning
-`YOLOv8` • `TensorFlow / Keras` • `OpenCV` • `CNN (ResNet50, VGG16)` • `MLP` • `Flutter` • `Flask` • `SQLite`
-
-### 🧰 Outils de Développement, Test & Simulation
-`Vehicle Spy` • `STM32CubeIDE` • `IAR Embedded Workbench` • `QEMU` • `GDB` • `Wokwi` • `VS Code` • `Git / GitHub`
-
----
-
-## 🚀 Projets & Réalisations Clés
-
-### 🚘 **Intégration de FreeRTOS sur une plateforme embarquée**
-*ACTIA Aeronautic Services Tunisie*
-- Intégration de l'architecture temps réel **FreeRTOS** sur un combiné d'instruments pour véhicule lourd (plateforme **Renesas RL78/G14**).
-- Développement en **C embarqué** d'une communication **CAN/J1939** (et **LIN**) via contrôleur **MCP2518FD**.
-- Gestion de la synchronisation entre les différentes tâches de l'application (sémaphores, mutex, files d'attente).
-- Tests et validation des échanges CAN via **Vehicle Spy** et de l'interface utilisateur.
-
-### 🤖 [Conception et réalisation d’un robot de nettoyage](https://github.com/AhmedKammoun10/robot-nettoyage-intelligent)
-*TN SMART IOT*
-- Développement en **Python** d'un système de navigation autonome sur **Raspberry Pi 4**.
-- Intégration de **YOLOv8n** et **OpenCV** pour la détection et la localisation des déchets en temps réel.
-- Conception d'une application **Flutter** pour le suivi télémétrique et le pilotage du robot via **IoT**.
-
-### 🔌 **Développement d’un outil de diagnostic I²C**
-*Artibedded*
-- Développement en **C++** d'un outil de détection automatique des périphériques **I²C** sur **ESP32-C6**.
-- Intégration d'un multiplexeur **I²C (TCA9548A)** pour gérer les conflits d'adresses.
-- Conception et validation d'un prototype avec **ESP32-C6** et deux microcontrôleurs **ATtiny85** (simulations sur **Wokwi**).
-
-### 🧠 **Développement d’un système intelligent d’analyse émotionnelle**
-*École Nationale d’Électronique et des Télécommunications (ENET'Com)*
-- Analyse comparative d'architectures **CNN** (**VGG16**, **ResNet50**) pour la reconnaissance faciale des émotions.
-- Déploiement d'un modèle **CNN** optimisé sur **Raspberry Pi 5**.
-- Prototype de conduite intelligente : vision embarquée et contrôle d'actionneurs pour l'assistance au conducteur.
-
-### 🐧 [Validation de Logiciel Embarqué en Environnement Virtuel](https://github.com/Ahmedkammoun10/projet-qemu-raspberry)
-*Projet Personnel / Portfolio*
-- Mise en place d'un environnement **QEMU** pour simuler un **Raspberry Pi 3B** et valider des applications embarquées.
-- Déploiement d'un environnement **Linux embarqué**, compilation croisée d'applications en **C** et débogage avec **GDB**.
-- Automatisation des tests et validation logicielle via scripts **Bash**.
-
-### 🌱 [Système d'Irrigation Intelligent](https://github.com/AhmedKammoun10/Agriculture-Intelligente)
-*Projet Académique / Portfolio*
-- Système connecté autour d'**ESP32-C6**, modèle **MLP (Machine Learning)**, **Flask** et **SQLite**.
-- Acquisition et traitement de mesures environnementales (humidité du sol, température, humidité de l'air, rayonnement solaire).
-- Interface web de supervision pour le suivi en temps réel et le pilotage intelligent de l'arrosage.
-
----
-
-## 📊 Statistiques GitHub
+## 📊 Statistiques & Activité GitHub
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AhmedKammoun10&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
