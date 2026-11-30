@@ -52,36 +52,42 @@ Tout en étant issu du parcours d'ingénierie automobile et aéronautique, je co
 
 ## 🚀 Projets & Réalisations Clés
 
-### 🚘 **Intégration FreeRTOS & Bus CAN/J1939 (Combiné d'Instruments Véhicule Lourd)**
-- Intégration d'une architecture temps réel **FreeRTOS** sur plateforme **Renesas RL78/G14** pour combiné d'instruments.
-- Développement du firmware en **C embarqué** pour communication **CAN/J1939** et **LIN** via contrôleur **MCP2518FD**.
-- Gestion de la synchronisation multitâche (sémaphores, mutex, files de messages) et traitement d'interruptions CAN.
-- Tests et validation des trames et signaux avec **Vehicle Spy**.
+### 🚘 **Intégration de FreeRTOS sur une plateforme embarquée**
+*ACTIA Aeronautic Services Tunisie*
+- Intégration de l'architecture temps réel **FreeRTOS** sur un combiné d'instruments pour véhicule lourd (plateforme **Renesas RL78/G14**).
+- Développement en **C embarqué** d'une communication **CAN/J1939** (et **LIN**) via contrôleur **MCP2518FD**.
+- Gestion de la synchronisation entre les différentes tâches de l'application (sémaphores, mutex, files d'attente).
+- Tests et validation des échanges CAN via **Vehicle Spy** et de l'interface utilisateur.
 
-### 🤖 [Robot de Nettoyage Autonome](https://github.com/AhmedKammoun10/robot-nettoyage-intelligent)
-- Conception d'un robot mobile autonome avec navigation et détection d'obstacles sur **Raspberry Pi 4**.
-- Détection et localisation d'objets/déchets en temps réel via **YOLOv8n** et **OpenCV**.
-- Développement d'une application mobile en **Flutter** pour la télémesure et le pilotage distant via **IoT**.
+### 🤖 [Conception et réalisation d’un robot de nettoyage](https://github.com/AhmedKammoun10/robot-nettoyage-intelligent)
+*TN SMART IOT*
+- Développement en **Python** d'un système de navigation autonome sur **Raspberry Pi 4**.
+- Intégration de **YOLOv8n** et **OpenCV** pour la détection et la localisation des déchets en temps réel.
+- Conception d'une application **Flutter** pour le suivi télémétrique et le pilotage du robot via **IoT**.
 
-### 🐧 [Validation de Logiciel Embarqué en Environnement Virtuel (QEMU)](https://github.com/Ahmedkammoun10/projet-qemu-raspberry)
-- Mise en place d'un banc de test virtuel avec **QEMU** pour émuler un **Raspberry Pi 3B (ARM)**.
-- Déploiement d'un environnement **Linux embarqué**, compilation croisée d'applications en **C** et débogage distant avec **GDB**.
-- Automatisation des scénarios de validation logicielle sans matériel physique via scripts **Bash**.
+### 🔌 **Développement d’un outil de diagnostic I²C**
+*Artibedded*
+- Développement en **C++** d'un outil de détection automatique des périphériques **I²C** sur **ESP32-C6**.
+- Intégration d'un multiplexeur **I²C (TCA9548A)** pour gérer les conflits d'adresses.
+- Conception et validation d'un prototype avec **ESP32-C6** et deux microcontrôleurs **ATtiny85** (simulations sur **Wokwi**).
 
-### 🌱 [Système d'Irrigation Intelligent (Edge AI & IoT)](https://github.com/AhmedKammoun10/Agriculture-Intelligente)
-- Contrôleur d'irrigation automatisé basé sur **ESP32-C6** et algorithme de prédiction **MLP (Machine Learning)**.
-- Interface web de supervision développée sous **Flask** avec base de données **SQLite** pour l'historique des capteurs.
-- Surveillance et prise de décision intelligente selon l'humidité du sol, température, humidité ambiante et rayonnement solaire.
+### 🧠 **Développement d’un système intelligent d’analyse émotionnelle**
+*École Nationale d’Électronique et des Télécommunications (ENET'Com)*
+- Analyse comparative d'architectures **CNN** (**VGG16**, **ResNet50**) pour la reconnaissance faciale des émotions.
+- Déploiement d'un modèle **CNN** optimisé sur **Raspberry Pi 5**.
+- Prototype de conduite intelligente : vision embarquée et contrôle d'actionneurs pour l'assistance au conducteur.
 
-### 🧠 **Système d'Analyse Émotionnelle pour l'Aide à la Conduite (Cockpit Intelligent)**
-- Développement d'un système de sécurité active avec vision par ordinateur déployé sur **Raspberry Pi 5**.
-- Analyse comparative d'architectures CNN (**VGG16**, **ResNet50**) et optimisation pour l'inférence temps réel.
-- Détection faciale et asservissement d'actionneurs du véhicule pour l'assistance au conducteur.
+### 🐧 [Validation de Logiciel Embarqué en Environnement Virtuel](https://github.com/Ahmedkammoun10/projet-qemu-raspberry)
+*Projet Personnel / Portfolio*
+- Mise en place d'un environnement **QEMU** pour simuler un **Raspberry Pi 3B** et valider des applications embarquées.
+- Déploiement d'un environnement **Linux embarqué**, compilation croisée d'applications en **C** et débogage avec **GDB**.
+- Automatisation des tests et validation logicielle via scripts **Bash**.
 
-### 🔌 **Outil de Diagnostic I²C Multiplexé sur ESP32-C6**
-- Conception d'un scanner/diagnostic de bus **I²C** en **C++** pour identifier automatiquement les composants connectés.
-- Gestion des conflits d'adresses matérielles via multiplexeur **TCA9548A** et communication de test avec nœuds **ATtiny85**.
-- Simulation et validation des signaux sur **Wokwi** avant intégration matérielle.
+### 🌱 [Système d'Irrigation Intelligent](https://github.com/AhmedKammoun10/Agriculture-Intelligente)
+*Projet Académique / Portfolio*
+- Système connecté autour d'**ESP32-C6**, modèle **MLP (Machine Learning)**, **Flask** et **SQLite**.
+- Acquisition et traitement de mesures environnementales (humidité du sol, température, humidité de l'air, rayonnement solaire).
+- Interface web de supervision pour le suivi en temps réel et le pilotage intelligent de l'arrosage.
 
 ---
 
